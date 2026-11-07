@@ -1,26 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title> I'm a Software Developer | I Craft Modern Tech Solutions | I Build Ideas Into Reality</title>
-
-    <link rel="stylesheet" href="css/styles.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300&family=Poppins&family=Questrial&display=swap"
-      rel="stylesheet"
-    />
-    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
-  </head>
-  <body>
-    <header class="header">
-  <a href="#" class="logo">
-    <img src="images/logo.png" alt="Dhanya N" />
-  </a>
-  <i class="bx bx-menu" id="menu-icon"></i>
-  <nav class="navbar">
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhanya N | Software Developer</title>
+<meta name="description" content="Portfolio of Dhanya N, MCA graduate and aspiring software developer. Immediate joiner, open to relocate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="header">
+  <a href="#home" class="logo" aria-label="Dhanya N - home"><img src="images/logo.png" alt="D"></a>
+  <nav class="navbar" id="navbar" aria-label="Main">
     <a href="#home" class="active">Home</a>
     <a href="#about">About</a>
     <a href="#techstack">Tech Stack</a>
@@ -28,300 +22,177 @@
     <a href="#personal-projects">Personal Projects</a>
     <a href="#contact">Contact</a>
   </nav>
+  <div class="actions">
+    <button class="toggle" id="theme" aria-label="Toggle light and dark theme" aria-pressed="false"><i class="bx bx-moon"></i><span></span></button>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navbar"><i class="bx bx-menu"></i></button>
+  </div>
 </header>
 
-    <section class="home" id="home">
-      <div class="home-content">
-        <h3>Hello, It's Me</h3>
-        <h1>Dhanya N</h1>
-        <h3><span class="multiple-text"></span></h3>
-        <p>
-          MCA graduate from Anna University, available to join immediately. Passionate about software development, with hands-on interest in AI tools and creative technology. Committed to writing clean, scalable code and building solutions that make a real impact. Actively looking for opportunities to apply my skills and contribute to a dynamic, growth-focused team.
-        </p>
-        <div class="social-media">
-          <a href="https://www.linkedin.com/in/dhanya15/"><i class="bx bxl-linkedin"></i></a>
-          <a href="https://github.com/Dhanya-15"><i class="bx bxl-github"></i></a>
-        </div>
-        <a href="assets/Resume.pdf" class="btn" download>Download Resume</a>
+<main>
+<section class="sec hero" id="home">
+  <div class="wrap two">
+    <div class="copy">
+      <div class="badges">
+        <span class="badge hot"><i class="bx bxs-zap"></i> Immediate Joiner</span>
+        <span class="badge hot"><i class="bx bxs-map"></i> Open to Relocate</span>
+        <span class="badge">MCA Graduate</span>
       </div>
-    </section>
-
-<section class="about" id="about">
-  <div class="about-img">
-    <img src="images/about.jpeg" alt="About Me" />
-  </div>
-
-  <div class="about-content">
-    <h2 class="heading">About <span>Me</span></h2>
-    <h3>MCA Graduate</h3>
-    <p>
-      Every line of code I write starts with a simple question: how can this look and feel as good as it works? <br>
-      That curiosity is what pulled me toward technology in the first place, and it's what kept me going through late nights debugging, learning new frameworks, and building projects that didn't always work on the first try. <br><br>
-      I hold an MCA from Anna University, and along the way, I built a genuine passion for software development. Every project I've built has taught me something valuable — patience, precision, creativity, and the satisfaction of turning an idea into something real. <br><br>
-      I'm not just looking to write code — I'm looking to build things that matter, work with people who push me to grow, and keep learning every single day.
-    </p>
-
-    <!-- Card Container for Education & Hobbies -->
-    <div class="about-cards">
-      
-     <!-- Education Card -->
-    <div class="about-card education-card">
-      <div class="card-header">
-        <i class="bx bxs-graduation"></i>
-        <h3>Education</h3>
+      <h1>Hi, I’m Dhanya N.</h1>
+      <h2>I turn ideas into <em>working applications.</em></h2>
+      <p>Aspiring software developer with hands-on project experience in web development, Python and database-driven applications. I’m excited to build useful products, solve real problems and grow as a developer.</p>
+      <div class="cta">
+        <a href="#projects" class="btn primary">Explore Projects <i class="bx bx-right-arrow-alt"></i></a>
+        <a href="assets/Resume.pdf" class="btn ghost" download>Download Resume <i class="bx bx-download"></i></a>
       </div>
-
-      <div class="education-item">
-        <img src="images/annauniv.png" alt="College of Engineering, Guindy" class="edu-logo">
-        <div class="edu-details">
-          <h4>Master of Computer Applications</h4>
-          <p class="edu-college">College of Engineering, Guindy</p>
-          <div class="edu-meta">
-            <span><i class='bx bx-calendar'></i> 2025</span>
-            <span><i class='bx bx-star'></i> CGPA: 6.9</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="education-item">
-        <img src="images/cres.jpg" alt="Crescent University" class="edu-logo">
-        <div class="edu-details">
-          <h4>Bachelor of Science in Computer Science</h4>
-          <p class="edu-college">Crescent University, Vandalur</p>
-          <div class="edu-meta">
-            <span><i class='bx bx-calendar'></i> 2023</span>
-            <span><i class='bx bx-star'></i> CGPA: 8.9</span>
-          </div>
-        </div>
-      </div>
+      <ul class="hl">
+        <li><i class="bx bx-code-alt"></i> Web Development</li>
+        <li><i class="bx bx-data"></i> Databases &amp; APIs</li>
+        <li><i class="bx bx-brain"></i> Python &amp; AI Projects</li>
+      </ul>
     </div>
-
-        <!-- Hobbies Card -->
-    <div class="about-card hobbies-card">
-      <div class="card-header">
-        <i class="bx bx-brain"></i>
-        <h3>Hobbies</h3>
+    <div class="stage" data-tilt aria-hidden="true"><div class="scene">
+      <span class="orbit"></span><span class="orbit o2"></span>
+      <div class="platform"></div>
+      <span class="sphere s1 fl" style="--d:9s"></span>
+      <div class="shop fl"><div class="sbar"><b>My E-Commerce</b><span><i class="bx bx-search"></i><i class="bx bx-cart"></i></span></div><div class="prods"><i class="bx bx-shopping-bag"></i><i class="bx bx-headphone"></i><i class="bx bx-briefcase-alt"></i></div></div>
+      <div class="laptop fl">
+        <div class="lscreen"><span class="dots"><i></i><i></i><i></i></span><pre><span class="ck">const</span> app = express();
+app.use(cors());
+app.get(<span class="cs">'/api/products'</span>,
+  <span class="ck">async</span> (req, res) => {
+  <span class="ck">const</span> items = <span class="ck">await</span> Product.find();
+  res.json(items);
+});</pre></div>
+        <div class="lbase"></div>
       </div>
-
-      <div class="hobby-tags">
-        <div class="hobby-tag">
-          <i class='bx bx-bot'></i>
-          <span>Exploring AI Tools</span>
-        </div>
-        <div class="hobby-tag">
-          <i class='bx bx-world'></i>
-          <span>Learning new Languages via Duolingo</span>
-        </div>
-        <div class="hobby-tag">
-          <i class='bx bx-mobile-alt'></i>
-          <span>Building Mini Web Applications</span>
-        </div>
-        <div class="hobby-tag">
-          <i class='bx bx-palette'></i>
-          <span>Exploring clean & modern designs</span>
-        </div>
-        <div class="hobby-tag">
-          <i class='bx bx-code-curly'></i>
-          <span>Experimenting with creative coding</span>
-        </div>
-        <div class="hobby-tag">
-          <i class='bx bx-rocket'></i>
-          <span>Exploring new technologies</span>
-        </div>
-      </div>
-    </div>
-  </div>
+      <div class="panel pf fl"><h4><i class="bx bx-line-chart"></i>Fitness Tracker</h4><div class="pfrow"><ul><li><i class="bx bx-check"></i> Plans</li><li><i class="bx bx-check"></i> BMI</li><li><i class="bx bx-check"></i> Progress</li></ul><div class="pie"><b>78%</b></div></div></div>
+      <div class="panel ts fl"><b>Tech Stack</b><div class="cl"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Python</span><span>JavaScript</span></div></div>
+      <div class="tile fl"><i class="bx bxl-react"></i></div>
+      <span class="sphere s2 fl" style="--d:6s"></span>
+      <span class="sign">Build<br>Learn<br>Grow</span>
+    </div></div>
   </div>
 </section>
 
-    <section class="services" id="techstack">
-  <h2 class="heading">Tech <span>Stack</span></h2>
-  <div class="services-container">
-
-    <div class="services-box tech-box">
-      <div class="tech-box-glow"></div>
-      <i class="bx bx-code-alt"></i>
-      <h3>Languages</h3>
-      <div class="tech-grid">
-        <div class="tech-item"><i class="bx bxl-python"></i><span>Python</span></div>
-        <div class="tech-item"><i class="bx bxl-java"></i><span>Java</span></div>
-        <div class="tech-item"><i class="bx bxl-html5"></i><span>HTML</span></div>
-        <div class="tech-item"><i class="bx bxl-css3"></i><span>CSS</span></div>
-        <div class="tech-item"><i class="bx bxl-javascript"></i><span>JavaScript</span></div>
-        <div class="tech-item"><i class="bx bxl-react"></i><span>React.js</span></div>
-        <div class="tech-item"><i class="bx bxl-nodejs"></i><span>Node.js</span></div>
+<section class="sec about" id="about">
+  <div class="wrap">
+    <div class="two top">
+      <div class="portrait" data-tilt>
+        <img src="images/about.jpeg" alt="Portrait of Dhanya N">
+        <div class="pbadges"><span class="badge"><i class="bx bxs-graduation"></i> MCA Graduate</span><span class="badge hot"><i class="bx bxs-zap"></i> Immediate Joiner</span></div>
+      </div>
+      <div class="copy">
+        <p class="hello">Hello, I'm</p>
+        <h2 class="big">Dhanya <b>N.</b></h2>
+        <h3>Aspiring Software Developer</h3>
+        <p>Every line of code I write starts with a simple question: how can this look and feel as good as it works? That curiosity pulled me toward technology, and it kept me going through late nights debugging, learning new frameworks and building projects that didn't always work on the first try.</p>
+        <p>I hold an MCA from Anna University. Every project I've built has taught me patience, precision and creativity. I'm looking to build things that matter, work with people who push me to grow, and keep learning every day.</p>
+        <div class="cta">
+          <a href="assets/Resume.pdf" class="btn primary" download><i class="bx bx-file"></i> Download Resume</a>
+          <a href="#projects" class="btn ghost">View Projects <i class="bx bx-right-arrow-alt"></i></a>
+        </div>
       </div>
     </div>
-
-    <div class="services-box tech-box">
-      <div class="tech-box-glow"></div>
-      <i class="bx bxs-data"></i>
-      <h3>Databases</h3>
-      <div class="tech-grid">
-        <div class="tech-item"><i class="bx bxl-postgresql"></i><span>PostgreSQL</span></div>
-        <div class="tech-item"><i class="bx bx-data"></i><span>MySQL</span></div>
-        <div class="tech-item"><i class="bx bxl-mongodb"></i><span>MongoDB</span></div>
-      </div>
+    <div class="info">
+      <article class="gcard" data-tilt>
+        <h3><i class="bx bxs-graduation"></i> Education</h3>
+        <div class="row"><img src="images/annauniv.png" alt="" class="edu"><div><h4>Master of Computer Applications</h4><p>Anna University, College of Engineering Guindy, Chennai</p><small><i class="bx bx-calendar"></i> 2025 &nbsp; <i class="bx bx-star"></i> CGPA: 6.9</small></div></div>
+        <div class="row"><img src="images/cres.jpg" alt="" class="edu"><div><h4>BSc Computer Science</h4><p>Crescent University, Vandalur</p><small><i class="bx bx-calendar"></i> 2023 &nbsp; <i class="bx bx-star"></i> CGPA: 8.9</small></div></div>
+      </article>
+      <article class="gcard" data-tilt>
+        <h3><i class="bx bx-user"></i> Quick Info</h3>
+        <ul class="qi">
+          <li><i class="bx bx-briefcase"></i><div><small>Experience</small>Fresher</div></li>
+          <li><i class="bx bx-map"></i><div><small>Location</small>Chennai, Tamil Nadu</div></li>
+          <li><i class="bx bx-code-block"></i><div><small>Preferred roles</small>Web / Frontend / Full Stack / Software Developer</div></li>
+          <li><i class="bx bx-time-five"></i><div><small>Availability</small><span class="badge hot">Immediate Joiner</span> <span class="badge hot">Open to Relocate</span></div></li>
+        </ul>
+      </article>
+      <article class="gcard" data-tilt>
+        <h3><i class="bx bx-heart"></i> Hobbies &amp; Interests</h3>
+        <ul class="pills">
+          <li><i class="bx bx-bot"></i> Exploring AI tools</li>
+          <li><i class="bx bx-world"></i> Learning languages via Duolingo</li>
+          <li><i class="bx bx-mobile-alt"></i> Building mini web applications</li>
+          <li><i class="bx bx-palette"></i> Exploring clean &amp; modern designs</li>
+          <li><i class="bx bx-code-curly"></i> Experimenting with creative coding</li>
+          <li><i class="bx bx-rocket"></i> Exploring new technologies</li>
+        </ul>
+      </article>
     </div>
-
-    <div class="services-box tech-box">
-      <div class="tech-box-glow"></div>
-      <i class="bx bx-cog"></i>
-      <h3>Tools</h3>
-      <div class="tech-grid">
-        <div class="tech-item"><i class="bx bxl-visual-studio"></i><span>VS Code</span></div>
-        <div class="tech-item"><i class="bx bxl-github"></i><span>GitHub</span></div>
-        <div class="tech-item"><i class="bx bx-terminal"></i><span>PyCharm</span></div>
-        <div class="tech-item"><i class="bx bxl-android"></i><span>Android Studio</span></div>
-        <div class="tech-item"><i class="bx bxl-aws"></i><span>AWS</span></div>
-      </div>
-    </div>
-
   </div>
 </section>
 
-    <section class="portfolio" id="projects">
-      <h2 class="heading">My <span>Projects</span></h2>
-      <div class="portfolio-container">
-        <div class="portfolio-box">
-          <img src="images/workout1.png" alt="Web Application" />
-          <div class="portfolio-layer">
-            <h4>Responsive Fitness Tracker</h4>
-            <p>A Platform for tracking workouts, progress with other seamless features.</p>
-            <a href="https://dhanya-15.github.io/WorkoutPage-FrontEnd-/"><i class="bx bx-link-external"></i></a>
-          </div>
-        </div>
-
-        <div class="portfolio-box">
-          <img src="images/ecom.png" alt="Ecom" />
-          <div class="portfolio-layer">
-            <h4>Full Stack E-Commerce Website</h4>
-            <p>MERN stack app for online product showcase with search bar and cart functionality.</p>
-            <a href="https://github.com/Dhanya-15/Ecom/tree/main/Ecommerce"><i class="bx bx-link-external"></i></a>
-          </div>
-        </div>
-
-        <div class="portfolio-box">
-          <img src="images/AI.png" alt="AI voice assistant" />
-          <div class="portfolio-layer">
-            <h4>Project - Iris</h4>
-            <p>An AI-powered chatbot designed for natural, interactive conversations and real-time assistance.</p>
-            <a href="https://github.com/Dhanya-15/Project-Iris"><i class="bx bx-link-external"></i></a>
-          </div>
-        </div>
-
-        <div class="portfolio-box">
-          <img src="images/arduino.png" alt="IoT Project" />
-          <div class="portfolio-layer">
-            <h4>Garbage Monitoring System (IoT)</h4>
-            <p>Smart garbage system using ultrasonic sensor & Arduino.</p>
-            <a href="https://github.com/Dhanya-15/Garbage-Monitoring-System-using-Iot"><i class="bx bx-link-external"></i></a>
-          </div>
-        </div>
-
-        <div class="portfolio-box">
-          <img src="images/sugarcane.png" alt="ML Project" />
-          <div class="portfolio-layer">
-            <h4>Sugarcane Leaf Disease Detection (ML)</h4>
-            <p>Built with EfficientNet-B2 + LIME for explainability.</p>
-            <a href="https://github.com/Dhanya-15/Sugarcane-Leaf-Disease-Detection"><i class="bx bx-link-external"></i></a>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <section class="portfolio" id="personal-projects">
-      <h2 class="heading">Personal <span>Projects</span></h2>
-      <div class="portfolio-container">
-        <div class="portfolio-box">
-          <img src="images/memoflip.png" alt="Memo Flip Game" />
-          <div class="portfolio-layer">
-            <h4>Memo Flip Game</h4>
-            <p>Python-based memory game with multiple levels and a reward system.</p>
-            <a href="https://dhanya-15.github.io/memoflip-web/"><i class="bx bx-link-external"></i></a>
-          </div>
-        </div>
-
-        <div class="portfolio-box">
-          <img src="images/journal.png" alt="Journal App" />
-          <div class="portfolio-layer">
-            <h4>Journal App</h4>
-            <p>Personal Journal app with font and theme customization, and time-stamped entries.</p>
-            <a href="https://dhanya-15.github.io/My-journal/"><i class="bx bx-link-external"></i></a>
-          </div>
-        </div>
-
-        <div class="portfolio-box">
-          <img src="images/workout2.png" alt="Journal App" />
-          <div class="portfolio-layer">
-            <h4>Workout web page</h4>
-            <p>A simple workout web page with day wise workout lists.</p>
-            <a href="https://dhanya-15.github.io/Workout-routine-webpage/"><i class="bx bx-link-external"></i></a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="contact">
-  <h2 class="heading">Contact <span>Me!</span></h2>
-
-  <div class="contact-container">
-    <div class="contact-info">
-      <div class="contact-info-item">
-        <i class='bx bx-envelope'></i>
-        <div>
-          <h4>Email</h4>
-          <p>dhanyanesam15@gmail.com</p>
-        </div>
-      </div>
-      <div class="contact-info-item">
-        <i class='bx bxl-linkedin'></i>
-        <div>
-          <h4>LinkedIn</h4>
-          <p>linkedin.com/in/dhanya15</p>
-        </div>
-      </div>
-      <div class="contact-info-item">
-        <i class='bx bxl-github'></i>
-        <div>
-          <h4>GitHub</h4>
-          <p>github.com/Dhanya-15</p>
-        </div>
-      </div>
-      <p class="contact-note">
-        Have an opportunity or a project in mind? I'd love to hear from you — drop a message and I'll get back to you soon.
-      </p>
+<section class="sec" id="techstack">
+  <div class="wrap">
+    <div class="head split">
+      <div><p class="eyebrow">My skills &amp; tools</p><h2 class="title">Tech <b>Stack</b></h2><p class="lead">Technologies I've worked with and the tools I use to build web applications and solve problems.</p></div>
+      <div class="cube3d" aria-hidden="true"><i class="bx bx-code-alt"></i></div>
     </div>
+    <div class="filters" id="techFilters" role="group" aria-label="Filter technologies"></div>
+    <div class="tech-grid" id="techGrid"></div>
+  </div>
+</section>
 
-    <form action="https://formsubmit.co/dhanyanesam15@gmail.com" method="POST" class="contact-form">
-      <div class="input-box">
-        <input type="text" name="name" placeholder="Full Name" required />
-        <input type="email" name="email" placeholder="Email Address" required />
+<section class="sec" id="projects">
+  <div class="wrap">
+    <div class="head split">
+      <div><p class="eyebrow">My projects</p><h2 class="title">Things I've <b>Built</b></h2><p class="lead">Projects ranging from web applications to AI/ML and IoT solutions. Each one helped me learn something new and sharpen my skills.</p></div>
+      <div class="filters" id="projFilters" role="group" aria-label="Filter projects"></div>
+    </div>
+    <div class="grid" id="projGrid"></div>
+    <div class="more"><button class="btn primary" id="projMore" hidden><i class="bx bx-grid-alt"></i> View All Projects</button></div>
+  </div>
+</section>
+
+<section class="sec" id="personal-projects">
+  <div class="wrap">
+    <div class="head split">
+      <div><p class="eyebrow">Side projects &amp; explorations</p><h2 class="title">Personal <b>Projects</b></h2><p class="lead">Small, self-initiated projects where I explored new technologies, built ideas and improved my problem-solving skills.</p></div>
+      <div class="filters" id="persFilters" role="group" aria-label="Filter personal projects"></div>
+    </div>
+    <div class="grid h" id="persGrid"></div>
+    <div class="more"><button class="btn ghost" id="persMore" hidden><i class="bx bx-grid-alt"></i> View All Projects</button></div>
+  </div>
+</section>
+
+<section class="sec" id="contact">
+  <div class="wrap two top">
+    <div class="copy">
+      <p class="eyebrow">Get in touch</p>
+      <h2 class="title">Let’s <b>Connect</b></h2>
+      <p class="lead">Have an opportunity or project in mind? Let's talk.</p>
+      <div class="cwrap">
+        <div class="orb" data-tilt aria-hidden="true"><span class="ring"></span><img src="images/logo.png" alt=""></div>
+        <div class="ccards">
+          <a class="gcard c" href="mailto:dhanyanesam15@gmail.com"><i class="bx bx-envelope"></i><div><h4>Email</h4><p>dhanyanesam15@gmail.com</p></div></a>
+          <a class="gcard c" href="https://www.linkedin.com/in/dhanya15/" target="_blank" rel="noopener"><i class="bx bxl-linkedin"></i><div><h4>LinkedIn</h4><p>linkedin.com/in/dhanya15</p></div></a>
+          <a class="gcard c" href="https://github.com/Dhanya-15" target="_blank" rel="noopener"><i class="bx bxl-github"></i><div><h4>GitHub</h4><p>github.com/Dhanya-15</p></div></a>
+          <p class="note">Open to developer opportunities and freelance collaborations.</p>
+        </div>
       </div>
-      <div class="input-box">
-        <input type="number" name="mobile" placeholder="Mobile Number" />
-        <input type="text" name="subject" placeholder="Subject" required />
+    </div>
+    <form class="gcard form" id="form" action="https://formsubmit.co/dhanyanesam15@gmail.com" method="POST" novalidate>
+      <input type="hidden" name="_subject" value="New portfolio message">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="two2">
+        <label class="f"><i class="bx bx-user"></i><input type="text" name="name" placeholder="Full Name" aria-label="Full Name" autocomplete="name" required minlength="2"></label>
+        <label class="f"><i class="bx bx-envelope"></i><input type="email" name="email" placeholder="Email Address" aria-label="Email Address" autocomplete="email" required></label>
       </div>
-      <textarea name="message" cols="30" rows="8" placeholder="Your Message" required></textarea>
-      <button type="submit" class="btn">
-        Send Message <i class='bx bx-send'></i>
-      </button>
+      <label class="f"><i class="bx bx-list-ul"></i><input type="text" name="subject" placeholder="Subject" aria-label="Subject" required></label>
+      <label class="f ta"><i class="bx bx-message-detail"></i><textarea name="message" rows="7" placeholder="Your Message" aria-label="Your Message" required minlength="10"></textarea></label>
+      <button type="submit" class="btn primary full"><i class="bx bx-send"></i> Send Message</button>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
     </form>
   </div>
 </section>
+</main>
 
-    <footer class="footer">
-      <div class="footer-text">
-        <p>Copyright &copy; 2025 by Dhanya N | All Rights Reserved</p>
-      </div>
-      <div class="footer-iconTap">
-        <a href="#home"><i class="bx bx-up-arrow-alt"></i></a>
-      </div>
-    </footer>
-
-    <script src="https://unpkg.com/scrollreveal"></script>
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-    <script src="js/script.js"></script>
-  </body>
+<footer class="footer">
+  <p>Copyright &copy; <span id="year">2025</span> Dhanya N | All Rights Reserved</p>
+  <a href="#home" class="top-btn" aria-label="Back to top"><i class="bx bx-up-arrow-alt"></i></a>
+</footer>
+<script src="js/script.js"></script>
+</body>
 </html>
