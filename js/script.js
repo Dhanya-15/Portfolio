@@ -14,7 +14,7 @@ const PROJECTS = [
   { t: 'Fitverse - 3D Workout Tracker', cat: 'Web Apps', icon: 'bx-dumbbell', img: 'images/workout1.png', tags: ['Web App', 'Frontend'],
     d: 'A platform for tracking workouts and progress, with other seamless features.', live: 'https://dhanya-15.github.io/fitverse-workout-web/' },
   { t: 'Full Stack E-Commerce Website', cat: 'Web Apps', icon: 'bx-cart', img: 'images/ecom.png', tags: ['Web App', 'MERN'],
-    d: 'MERN stack app for online product showcase with a search bar and cart functionality.', code: 'https://shopio-ecommerce-client.vercel.app/' },
+    d: 'MERN stack app for online product showcase with a search bar and cart functionality.', live: 'https://shopio-ecommerce-client.vercel.app/' },
   { t: 'Project Iris', cat: 'AI / ML', icon: 'bx-bot', img: 'images/AI.png', tags: ['AI / ML', 'Chatbot'],
     d: 'An AI-powered chatbot designed for natural, interactive conversations and real-time assistance.', code: 'https://github.com/Dhanya-15/Project-Iris' },
   { t: 'Garbage Monitoring System', cat: 'IoT', icon: 'bx-wifi', img: 'images/arduino.png', tags: ['IoT', 'Arduino'],
