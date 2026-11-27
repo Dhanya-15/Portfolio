@@ -14,7 +14,7 @@ const PROJECTS = [
   { t: 'Fitverse - 3D Workout Tracker', cat: 'Web Apps', icon: 'bx-dumbbell', img: 'images/workout1.png', tags: ['Web App', 'Frontend'],
     d: 'A platform for tracking workouts and progress, with other seamless features.', live: 'https://dhanya-15.github.io/fitverse-workout-web/' },
   { t: 'Full Stack E-Commerce Website', cat: 'Web Apps', icon: 'bx-cart', img: 'images/ecom.png', tags: ['Web App', 'MERN'],
-    d: 'MERN stack app for online product showcase with a search bar and cart functionality.', code: 'https://github.com/Dhanya-15/Ecom/tree/main/Ecommerce' },
+    d: 'MERN stack app for online product showcase with a search bar and cart functionality.', code: 'https://shopio-ecommerce-client.vercel.app/' },
   { t: 'Project Iris', cat: 'AI / ML', icon: 'bx-bot', img: 'images/AI.png', tags: ['AI / ML', 'Chatbot'],
     d: 'An AI-powered chatbot designed for natural, interactive conversations and real-time assistance.', code: 'https://github.com/Dhanya-15/Project-Iris' },
   { t: 'Garbage Monitoring System', cat: 'IoT', icon: 'bx-wifi', img: 'images/arduino.png', tags: ['IoT', 'Arduino'],
@@ -28,8 +28,6 @@ const PERSONAL = [
     d: 'Python-based memory game with multiple levels and a reward system.', live: 'https://dhanya-15.github.io/memoflip-web/' },
   { t: 'MyJournal Web App', cat: 'Web Apps', icon: 'bx-book', img: 'images/journal.png', tags: ['Web App', 'Themes'],
     d: 'Personal journal app with font and theme customization, and time-stamped entries.', live: 'https://my-journal-eta-one.vercel.app/' },
-  { t: 'Workout Web Page', cat: 'Web Apps', icon: 'bx-run', img: 'images/workout2.png', tags: ['Web App'],
-    d: 'A simple workout web page with day-wise workout lists.', live: 'https://dhanya-15.github.io/Workout-routine-webpage/' }
 ];
 
 const LIMIT = 6; // cards shown before "View All Projects"
